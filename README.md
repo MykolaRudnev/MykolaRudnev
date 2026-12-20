@@ -45,7 +45,18 @@ I've spent **6+ years** building and shipping frontends for web apps and online 
 
 ## My products
 
-**[Claspwell](https://www.claspwell.com/)** is my AI shopping assistant for Magento 2 / Hyvä stores. I built an Alpine.js widget that helps shoppers narrow down a category and find products in the live catalog.
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://www.mrudnev.com/case-studies/claspwell-magento-ai"><img src="assets/profile/claspwell.jpg" alt="Claspwell homepage preview — AI shopping assistant for Magento 2 / Hyvä stores" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Claspwell</h3>
+      <p>My AI shopping assistant for Magento 2 / Hyvä stores. I built the <strong>Alpine.js widget</strong> that helps shoppers choose a category and find products in the live catalog.</p>
+      <p><a href="https://www.mrudnev.com/case-studies/claspwell-magento-ai">Read the case study</a> · <a href="https://www.claspwell.com/">Visit Claspwell</a></p>
+    </td>
+  </tr>
+</table>
 
 **[Duehint](https://duehint.com/)** is my tool for automating invoice reminders. I built it to take the repetitive follow-up emails off your plate.
 
